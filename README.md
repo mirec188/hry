@@ -1,6 +1,8 @@
 # [Arcade 188](https://mirec188.github.io/hry/)
 
-Slovenské hry do prehliadača a na stiahnutie. Každá hra má vlastnú stránku. Rozcestník si v prehliadači pamätá len výber obľúbených hier.
+Hry do prehliadača a na stiahnutie. Každá hra má vlastnú stránku. Rozcestník si v prehliadači pamätá len výber obľúbených hier.
+
+[Fallout Mobile](https://mirec188.github.io/fallout-touch/) je neoficiálny dotykový spúšťač pre Fallout 1. Na prvé spustenie potrebuješ vlastné herné súbory. Ak ich máš v priečinku, zbaľ ho do ZIPu spolu so súbormi `MASTER.DAT`, `CRITTER.DAT` a podpriečinkom `DATA`. V spúšťači zvoľ **Vybrať ZIP**.
 
 ## Spustenie
 
@@ -15,4 +17,4 @@ Stačí spustiť `python3 -m http.server 8205 --bind 127.0.0.1` v koreňovom pri
 
 ## Písma
 
-Stránka používa lokálne písma [DM Sans](assets/fonts/dmsans-OFL.txt) a [Space Grotesk](assets/fonts/spacegrotesk-OFL.txt). V nápisoch Dlháče a KARLOFKA sú použité obrysy písmen z písiem Barlow Condensed a Permanent Marker.
+Stránka používa lokálne písma [DM Sans](assets/fonts/dmsans-OFL.txt) a [Space Grotesk](assets/fonts/spacegrotesk-OFL.txt). Nápisy Dlháče a Fallout Mobile používajú obrysy písma Barlow Condensed. Nápis KARLOFKA vychádza z písma Permanent Marker.

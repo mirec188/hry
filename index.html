@@ -6,24 +6,24 @@
   <meta name="theme-color" content="#0e0e13">
   <meta name="color-scheme" content="dark">
   <meta name="robots" content="noindex,nofollow">
-  <title>Arcade 188 – Slovenské hry</title>
-  <meta name="description" content="Zahraj si NADIR 9, KARLOFKU, OFFLINE či Total Royal 2 priamo v prehliadači alebo si stiahni Dlháče pre Windows a Mac.">
+  <title>Arcade 188 – Knižnica hier</title>
+  <meta name="description" content="Zahraj si NADIR 9, KARLOFKU či Total Royal 2 alebo si stiahni Dlháče. Pre Fallout Mobile potrebuješ ZIP s vlastnými súbormi hry Fallout 1.">
   <link rel="canonical" href="https://mirec188.github.io/hry/">
   <meta property="og:url" content="https://mirec188.github.io/hry/">
-  <meta property="og:title" content="Arcade 188 – Slovenské hry">
+  <meta property="og:title" content="Arcade 188 – Knižnica hier">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="sk_SK">
   <meta property="og:description" content="Od Dlhých dielov až po vzdialené planéty. Vyber si hru do prehliadača alebo na stiahnutie.">
-  <meta property="og:image" content="https://mirec188.github.io/hry/assets/arcade-188.jpg">
-  <meta property="og:image:alt" content="Arcade 188 – Dlháče, KARLOFKA, Total Royal 2, OFFLINE a NADIR 9">
+  <meta property="og:image" content="https://mirec188.github.io/hry/assets/arcade-188.jpg?v=2">
+  <meta property="og:image:alt" content="Arcade 188 – Dlháče, KARLOFKA, Total Royal 2, Fallout Mobile a NADIR 9">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/arcade.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/art/nadir-9.webp" as="image" media="(min-width: 701px)" fetchpriority="high">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script defer src="app.js?v=2"></script>
 </head>
 <body>
   <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -79,7 +79,7 @@
   </header>
 
   <main class="wrap" id="hry">
-    <h1 class="sr">Arcade 188 – Slovenské hry</h1>
+    <h1 class="sr">Arcade 188 – Knižnica hier</h1>
     <section class="feature" aria-label="Výber hier" aria-roledescription="karusel" hidden>
       <div class="scene"></div>
       <div class="intro">
@@ -145,14 +145,15 @@
             <div class="caption"><span>Vesmírny súboj</span><svg aria-label="V prehliadači" role="img"><use href="#globe"/></svg><svg aria-label="Na stiahnutie" role="img"><use href="#download"/></svg></div>
           </a>
         </li>
-        <li id="offline" data-icon="compass" data-browser
-            data-description="Pressburg-7, rok 2047. Marekovi prišla esemeska, že zomrel. Námietku môže podať v najbližšom bankomate.">
-          <a href="https://mirec188.github.io/offline/">
+        <li id="fallout-mobile" data-icon="compass" data-browser data-genre="RPG"
+            data-platform="Neoficiálny spúšťač" data-action="Otvoriť spúšťač"
+            data-description="Potrebuješ vlastné súbory hry Fallout 1. Ak ich máš v priečinku, najprv ho zbaľ do ZIPu.">
+          <a href="https://mirec188.github.io/fallout-touch/" title="Použi vlastný ZIP s hrou Fallout 1. Ak máš súbory v priečinku, zbaľ ho do ZIPu.">
             <div class="cover">
-              <img class="art" src="assets/art/offline-small.webp" alt="">
-              <img class="wordmark" src="assets/logos/offline.svg" alt="OFFLINE">
+              <img class="art" src="assets/art/fallout-mobile-small.webp" alt="">
+              <img class="wordmark" src="assets/logos/fallout-mobile.svg" alt="Fallout Mobile">
             </div>
-            <div class="caption"><span>Sci-fi adventúra</span><svg aria-label="V prehliadači" role="img"><use href="#globe"/></svg></div>
+            <div class="caption"><span>Vyžaduje ZIP s hrou</span><svg aria-label="V prehliadači" role="img"><use href="#globe"/></svg></div>
           </a>
         </li>
         <li id="nadir-9" data-icon="swords" data-genre="Stratégia v reálnom čase" data-browser data-featured

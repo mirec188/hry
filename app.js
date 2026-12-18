@@ -92,7 +92,7 @@ function showSlide(index) {
   $("#description").textContent = game.description;
   $("#launch").href = game.play || game.url;
   $("#launch use").setAttribute("href", game.browser ? "#play" : "#download");
-  $("#launch span").textContent = game.browser ? "Hrať teraz" : "Stiahnuť hru";
+  $("#launch span").textContent = game.action || (game.browser ? "Hrať teraz" : "Stiahnuť hru");
   $("#launch").setAttribute("aria-label", $("#launch span").textContent + " – " + game.title);
   updateHeart($(".actions .heart"), game);
   dots.forEach((dot, i) => dot.setAttribute("aria-pressed", selected === i));

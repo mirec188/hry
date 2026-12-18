@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 70">
-  <defs>
-    <path id="word" fill-rule="evenodd" d="M10 0H44L54 10V60L44 70H10L0 60V10ZM16 14V56H38V14ZM65 0H112V14H82V31H108V45H82V70H65ZM122 0H169V14H139V31H165V45H139V70H122ZM179 0H196V56H223V70H179ZM233 0H250V70H233ZM262 0H278L298 37V0H313V70H297L277 33V70H262ZM325 0H360V14H341V28H359V42H341V56H360V70H325Z"/>
-    <clipPath id="scan"><path d="M0 0H360V43H0ZM0 49H360V70H0Z"/></clipPath>
-    <clipPath id="line"><path d="M0 44H360V48H0Z"/></clipPath>
-  </defs>
-  <use href="#word" fill="#dcfffc" clip-path="url(#scan)"/>
-  <use href="#word" fill="#60fff2" clip-path="url(#line)" x="-4"/>
-</svg>

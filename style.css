@@ -144,7 +144,7 @@ main { flex: 1; padding-block: 30px 60px; scroll-margin-top: 85px }
     linear-gradient(0deg,#0d091873,transparent 30%);
 }
 [data-game="karlofka"] { --focus: 50% 38% }
-[data-game="offline"] { --focus: 50% 5% }
+[data-game="fallout-mobile"] { --focus: 79% 59% }
 [data-game="dlhace"] { --focus: 50% 46% }
 [data-game="total-royal-2"] { --focus: 50% 48% }
 @media (min-width: 961px) {
@@ -154,8 +154,8 @@ main { flex: 1; padding-block: 30px 60px; scroll-margin-top: 85px }
       linear-gradient(0deg,#0d091873,transparent 30%);
   }
 }
-[data-game="offline"] .scene img, [data-game="karlofka"] .scene img { width: 63% }
-[data-game="offline"] .scene::after, [data-game="karlofka"] .scene::after {
+[data-game="karlofka"] .scene img { width: 63% }
+[data-game="karlofka"] .scene::after {
   background: linear-gradient(90deg, #16141e 37%, #16141ebd 44%, transparent 66%), linear-gradient(0deg,#0d09186b,transparent 34%);
 }
 .intro { align-self: center; padding-bottom: 22px; max-width: 48% }
@@ -170,7 +170,7 @@ main { flex: 1; padding-block: 30px 60px; scroll-margin-top: 85px }
   margin: clamp(19px, 1.6vw, 28px) 0 18px -2px;
 }
 .title-art { width: 100%; height: 100%; object-fit: contain; object-position: left center }
-[data-game="dlhace"] .intro h2, [data-game="total-royal-2"] .intro h2 { height: clamp(75px, 6vw, 94px); margin-block: 12px }
+:is([data-game="dlhace"], [data-game="total-royal-2"], [data-game="fallout-mobile"]) .intro h2 { height: clamp(75px, 6vw, 94px); margin-block: 12px }
 .intro p {
   max-width: 26em;
   color: #e0dfe8;
@@ -255,7 +255,8 @@ main { flex: 1; padding-block: 30px 60px; scroll-margin-top: 85px }
 #dlhace { --crop: 97% 50%; --logo: 66% }
 #karlofka { --crop: 50% 32%; --logo: 86% }
 #total-royal-2 { --crop: 97% 50%; --logo: 72% }
-#offline { --crop: 50% 3%; --logo: 72% }
+#fallout-mobile { --crop: 94% 50%; --logo: 72% }
+#fallout-mobile .caption span { color: #ffce78 }
 #nadir-9 { --crop: 1% 50%; --logo: 80% }
 .cover::before { content: ""; z-index: -1; background: linear-gradient(0deg, #06050bfa, #0b0a1494 21%, transparent 48%) }
 .wordmark { width: var(--logo, 77%); margin-bottom: 12%; filter: drop-shadow(0 2px 8px #000b) }
@@ -316,8 +317,8 @@ footer svg { margin-left: 9px; width: 14px; fill: var(--lilac); stroke: none }
   .intro p { max-width: 22em }
   .scene img { width: 82% }
   .scene::after { background: linear-gradient(90deg,#16141e 18%,#16141ef2 35%,#16141eba 54%,transparent 76%) }
-  [data-game="offline"] .scene img, [data-game="karlofka"] .scene img { width: 54% }
-  [data-game="offline"] .scene::after, [data-game="karlofka"] .scene::after {
+  [data-game="karlofka"] .scene img { width: 54% }
+  [data-game="karlofka"] .scene::after {
     background: linear-gradient(90deg, #16141e 46%, #16141ea8 55%, transparent 72%);
   }
   .bar { gap: 32px }
@@ -356,7 +357,7 @@ footer svg { margin-left: 9px; width: 14px; fill: var(--lilac); stroke: none }
     margin: 0 0 14px -1px;
     filter: drop-shadow(0 2px 6px #0009);
   }
-  [data-game="dlhace"] .intro h2, [data-game="total-royal-2"] .intro h2 { height: 54px; margin-block: -12px 12px }
+  :is([data-game="dlhace"], [data-game="total-royal-2"], [data-game="fallout-mobile"]) .intro h2 { height: 54px; margin-block: -12px 12px }
   .intro p { max-width: 36em; font-size: .93rem; line-height: 1.45; margin-top: 12px; min-height: 4.35em }
   .meta { font-size: .77rem; gap: 5px 10px }
   .meta svg { width: 15px; height: 15px }
