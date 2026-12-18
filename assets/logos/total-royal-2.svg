@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="420" viewBox="0 0 680 210">
+<defs>
+<linearGradient id="pearl" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d8e6f4"/></linearGradient>
+<linearGradient id="fuel" x2=".28" y2="1"><stop stop-color="#ffa34b"/><stop offset="1" stop-color="#ff551e"/></linearGradient>
+</defs>
+<g transform="translate(52 9) skewX(-14)">
+<g fill="url(#pearl)" fill-rule="evenodd">
+<path d="M0 0H98V24H65V88H34V24H0Z"/>
+<path d="M120 0H191L204 13V70L186 88H114L102 76V18ZM139 23L133 29V65H168L173 60V23Z"/>
+<path d="M209 0H309V24H275V88H244V24H209Z"/>
+<path d="M336 0H376L408 88H374L369 73H330L322 88H289ZM352 23L339 53H364Z"/>
+<path d="M412 0H444V64H506V72L490 88H412Z"/>
+<path d="M0 98H90L103 111V143L89 157L108 186H71L56 160H31V186H0ZM31 120V139H66L72 133V120Z"/>
+<path d="M130 98H201L214 111V168L196 186H124L112 174V116ZM149 121L143 127V163H178L183 158V121Z"/>
+<path d="M213 98H249L272 132L295 98H329L287 156V186H256V156Z"/>
+<path d="M347 98H385L418 186H385L379 171H338L331 186H298ZM360 121L347 151H373Z"/>
+<path d="M422 98H453V162H506V186H422Z"/>
+</g>
+<path fill="url(#fuel)" d="M520 0H606L628 22V72L562 145H629V186H514V146L583 63V42H520Z"/>
+<path fill="#ff8640" d="M514 53H562L553 64H514ZM514 74H545L536 85H514Z"/>
+</g>
+</svg>

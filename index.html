@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e0e13">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Arcade 188 – Slovenské hry</title>
+  <meta name="description" content="Zahraj si NADIR 9, KARLOFKU, OFFLINE či Total Royal 2 priamo v prehliadači alebo si stiahni Dlháče pre Windows a Mac.">
+  <link rel="canonical" href="https://mirec188.github.io/hry/">
+  <meta property="og:url" content="https://mirec188.github.io/hry/">
+  <meta property="og:title" content="Arcade 188 – Slovenské hry">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sk_SK">
+  <meta property="og:description" content="Od Dlhých dielov až po vzdialené planéty. Vyber si hru do prehliadača alebo na stiahnutie.">
+  <meta property="og:image" content="https://mirec188.github.io/hry/assets/arcade-188.jpg">
+  <meta property="og:image:alt" content="Arcade 188 – Dlháče, KARLOFKA, Total Royal 2, OFFLINE a NADIR 9">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/arcade.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/art/nadir-9.webp" as="image" media="(min-width: 701px)" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="gamepad" viewBox="0 0 24 24">
+      <path d="M7.5 5.2h9c2.6 0 4 1.8 4.5 4.4l1.2 6.2C23 20 19.8 21 18 19l-2.6-3H8.6L6 19c-1.8 2-5 1-4.2-3.2L3 9.6c.5-2.6 1.9-4.4 4.5-4.4Z"/>
+      <path d="M6 10.6h4m-2-2v4m7-.9h.1m2.3-2.4h.1"/>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 24 24">
+      <path d="M20.7 5.5a5.55 5.55 0 0 0-7.9 0l-.8.85-.8-.85A5.57 5.57 0 0 0 3.3 13.35L12 21l8.7-7.65a5.55 5.55 0 0 0 0-7.85Z"/>
+    </symbol>
+    <symbol id="dice" viewBox="0 0 24 24">
+      <g transform="rotate(-16,12,12)">
+        <rect x="3.5" y="3.5" width="17" height="17" rx="4"/>
+        <path stroke-width="2.8" d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01"/>
+      </g>
+    </symbol>
+    <symbol id="globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/>
+    </symbol>
+    <symbol id="download" viewBox="0 0 24 24">
+      <path d="M12 2.8v12.4m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M5 4.65c0-1.83 1.9-2.87 3.5-1.94L21 10.09c1.47.88 1.47 2.94 0 3.82L8.5 21.29C6.9 22.22 5 21.18 5 19.35Z"/>
+    </symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="swords" viewBox="0 0 24 24">
+      <path d="m3 3 4 1 11 11-3 3L4 7zM14 19l5-5m-2.5 2.5 5 5M14.8 7.3 18 4l3-1-1 4-3.2 3.2M5 14l5 5m-2.5-2.5-5 5m6.8-6.8-1.8 1.8"/>
+    </symbol>
+    <symbol id="compass" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><path d="m7.5 16.5 2.7-6.3 6.3-2.7-2.7 6.3Z"/>
+    </symbol>
+    <symbol id="aim" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/>
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#kniznica">Preskočiť na hry</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./" aria-label="Arcade 188, domov">
+        <img src="assets/arcade.svg" width="36" height="32" alt="">
+        <span>Arcade <span>188</span></span>
+      </a>
+      <nav aria-label="Hlavná ponuka" hidden>
+        <a href="#hry" aria-current="page"><svg><use href="#gamepad"/></svg><span>Hry</span></a>
+        <a href="#oblubene"><svg><use href="#heart"/></svg><span>Obľúbené</span></a>
+      </nav>
+      <button id="random" aria-label="Náhodná hra" title="Vybrať náhodnú hru" hidden>
+        <svg><use href="#dice"/></svg><span>Náhodná hra</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap" id="hry">
+    <h1 class="sr">Arcade 188 – Slovenské hry</h1>
+    <section class="feature" aria-label="Výber hier" aria-roledescription="karusel" hidden>
+      <div class="scene"></div>
+      <div class="intro">
+        <div class="meta">
+          <span><svg><use id="genre-icon"/></svg><span id="genre"></span></span>
+          <span><svg><use id="platform-icon"/></svg><span id="platform"></span></span>
+        </div>
+        <h2 aria-live="polite" aria-atomic="true"><img class="title-art" alt=""></h2>
+        <p id="description"></p>
+        <div class="actions">
+          <a class="primary" id="launch"><svg><use/></svg><span></span></a>
+          <button class="heart"><svg aria-hidden="true"><use href="#heart"/></svg></button>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="selectors" role="group" aria-label="Vybrať hru"></div>
+        <div class="arrows">
+          <button aria-label="Predošlá hra"><svg><use href="#chevron"/></svg></button>
+          <button aria-label="Ďalšia hra"><svg><use href="#chevron"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="kniznica" aria-labelledby="heading">
+      <div class="tools">
+        <h2><span id="heading">Knižnica hier</span><span id="count" aria-live="polite" hidden></span></h2>
+        <div class="filters" role="group" aria-label="Filtrovať podľa dostupnosti" hidden>
+          <button data-filter="all" aria-pressed="true">Všetky</button>
+          <button data-filter="browser" aria-pressed="false"><svg><use href="#globe"/></svg>V prehliadači</button>
+          <button data-filter="download" aria-pressed="false"><svg><use href="#download"/></svg>Na stiahnutie</button>
+        </div>
+      </div>
+
+      <ul class="games">
+        <li id="dlhace" data-icon="aim" data-platform="Windows a macOS" data-download
+            data-description="Na Hany Meličkovej čaká posledná 33. Spojazdni tri vysielače a prebi sa cez hordy zombíkov k trolejbusu.">
+          <a href="https://mirec188.github.io/dlhace/">
+            <div class="cover">
+              <img class="art" src="assets/art/dlhace-small.webp" alt="">
+              <img class="wordmark" src="assets/logos/dlhace.svg" alt="Dlháče">
+            </div>
+            <div class="caption"><span>Zombie FPS · 18+</span><svg aria-label="Na stiahnutie" role="img"><use href="#download"/></svg></div>
+          </a>
+        </li>
+        <li id="karlofka" data-icon="compass" data-browser
+            data-description="Dlhé diely, jeseň 2000. Po párty chýba jedna z otcových bední. Nájdi ju, kým sa rodičia vrátia z práce.">
+          <a href="https://mirec188.github.io/karlofka/">
+            <div class="cover">
+              <img class="art" src="assets/art/karlofka-small.webp" alt="">
+              <img class="wordmark" src="assets/logos/karlofka.svg" alt="KARLOFKA">
+            </div>
+            <div class="caption"><span>Adventúra</span><svg aria-label="V prehliadači" role="img"><use href="#globe"/></svg></div>
+          </a>
+        </li>
+        <li id="total-royal-2" data-icon="aim" data-platform="Prehliadač a macOS" data-browser data-download
+            data-play="https://mirec188.github.io/total-royal-2/play/"
+            data-description="Sadni do kokpitu a vyzvi súpera na súboj v páse asteroidov. Kto prvý získa desať zostrelov, vyhráva.">
+          <a href="https://mirec188.github.io/total-royal-2/">
+            <div class="cover">
+              <img class="art" src="assets/art/total-royal-2-small.webp" alt="">
+              <img class="wordmark" src="assets/logos/total-royal-2.svg" alt="Total Royal 2">
+            </div>
+            <div class="caption"><span>Vesmírny súboj</span><svg aria-label="V prehliadači" role="img"><use href="#globe"/></svg><svg aria-label="Na stiahnutie" role="img"><use href="#download"/></svg></div>
+          </a>
+        </li>
+        <li id="offline" data-icon="compass" data-browser
+            data-description="Pressburg-7, rok 2047. Marekovi prišla esemeska, že zomrel. Námietku môže podať v najbližšom bankomate.">
+          <a href="https://mirec188.github.io/offline/">
+            <div class="cover">
+              <img class="art" src="assets/art/offline-small.webp" alt="">
+              <img class="wordmark" src="assets/logos/offline.svg" alt="OFFLINE">
+            </div>
+            <div class="caption"><span>Sci-fi adventúra</span><svg aria-label="V prehliadači" role="img"><use href="#globe"/></svg></div>
+          </a>
+        </li>
+        <li id="nadir-9" data-icon="swords" data-genre="Stratégia v reálnom čase" data-browser data-featured
+            data-description="Vyber si Úniu alebo Veyru, postav základňu a znič súperovo veliteľstvo skôr, než padne tvoje.">
+          <a href="https://mirec188.github.io/nadir-9/">
+            <div class="cover">
+              <img class="art" src="assets/art/nadir-9-small.webp" srcset="assets/art/nadir-9-small.webp 960w, assets/art/nadir-9.webp 1536w" sizes="(max-width: 700px) 39vw, 1300px" alt="">
+              <img class="wordmark" src="assets/logos/nadir-9.svg" alt="NADIR 9">
+            </div>
+            <div class="caption"><span>Stratégia</span><svg aria-label="V prehliadači" role="img"><use href="#globe"/></svg></div>
+          </a>
+        </li>
+      </ul>
+      <div class="empty" hidden>
+        <svg><use href="#heart"/></svg>
+        <h3></h3>
+        <p></p>
+        <button class="primary">Zobraziť všetky hry</button>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Arcade 188</span>
+    <span>Vyrobené v Bratislave <svg aria-hidden="true" viewBox="0 0 13 11"><path d="M1 1h4v1h1v1h1V2h1V1h4v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H5v-1H4V9H3V8H2V7H1V6H0V2h1z"/></svg></span>
+  </footer>
+</body>
+</html>
